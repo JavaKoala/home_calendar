@@ -15,7 +15,7 @@ https://brew.sh
 brew install mysql
 Don't forget to secure your installation!
 
-### Install Ruby version 4.0.9
+### Install Ruby version 4.0.10
 
 I like rbenv, https://github.com/rbenv/rbenv
 
